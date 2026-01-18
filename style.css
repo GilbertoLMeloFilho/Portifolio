@@ -1,0 +1,61 @@
+.oxanium-<uniquifier> {
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+body{
+    margin: 0;
+    font-family: "Oxanium", sans-serif;
+}
+#container{
+    position: relative;
+}
+#navbar{
+    padding-top: 18px;
+    padding-bottom: 18px;
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    background-color: #313492;
+}
+.icone{
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 2px ;
+    padding-top: 6px;
+}
+#navbar_contato{
+    margin-right: 48px;
+    float: right;
+    background-color: hsla(0, 0%, 100%, 0);
+    border-radius: 7px;
+    height: 34px;
+    width: 93px;
+    border: 2px solid white;
+}
+.navbar_itens{
+    margin-right: 17px;
+    float: right;
+    background-color: hsla(0, 0%, 100%, 0);
+    border-radius: 7px;
+    height: 34px;
+    width: 93px;
+    border: 2px solid white;
+}
+#navbar_habilidades{
+    margin-right: 17px;
+    float: right;
+    background-color: hsla(0, 0%, 100%, 0);
+    border-radius: 7px;
+    height: 34px;
+    width: 121px;
+    border: 2px solid white;
+}
+#sessao1{
+    background-color: #00023D;
+    width: 100%;
+    height: 100vh;
+}
