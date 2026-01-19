@@ -1,0 +1,89 @@
+.oxanium-<uniquifier> {
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.chivo-mono-<uniquifier> {
+  font-family: "Chivo Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+#sessao3{
+    background-color: #00023D;
+    height: 80vh;
+    padding: 0px 0px 48px 0px;
+    color: white;
+}
+#text_Hab{
+    display: flex;
+    justify-content: center;
+    font-size: 64px;
+}
+#text_Hab > p{
+    margin: 61px;
+}
+#card_hab{
+    background-color: #9A9DE7;
+    height: 548px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#canjunto_cards_hab{
+    height: 450px;
+    width: 1100px;
+    background-color: transparent;
+    position: relative;
+}
+#cards_cima{
+    display: flex;
+    justify-content: space-around;
+}
+#cards_baixo{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 81px;
+}
+.cards_habs{
+    height: 161.6px;
+    width: 172.34px;
+    border-radius: 7px;
+    background-color: #313492;
+    box-shadow: 0px 5px 5px black;
+    
+}
+#descricao_cima{
+    display: flex;
+    position: absolute;
+    margin-top: 145px;
+    
+}
+#descricao_baixo{
+    display: flex;
+    position: absolute;
+    margin-top: 228px;
+}
+.descricao_hab{
+    height: 35px;
+    width: 100px;
+    border-radius: 7px;
+    background-color: #9A9DE7;
+    box-shadow: 0px 5px 10px black;
+    margin-left: 85px;
+    margin-right: 91px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Desc_JS{
+    width: 129px;
+    margin-left: 72px;
+    margin-right: 76px;
+
+}
+.cards_habs:hover{
+    box-shadow: 0px 0px 0px 20px #313492;
+}

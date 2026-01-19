@@ -7,7 +7,9 @@
     <<style>
         @import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&family=Oxanium:wght@200..800&display=swap');
     </style>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style_s1.css">
+    <link rel="stylesheet" href="style_s2.css">
+    <link rel="stylesheet" href="style_s3.css">
 </head>
 <body>
     <div id="navbar">
@@ -15,11 +17,11 @@
         </div>
         <div class="navbar_itens"><img src="icons8-teste-passado-48.png" alt="icone Projetos" class="icone"> Projetos
         </div>
-        <div id="navbar_habilidades" class="navbar_itens"><img src="icons8-html-48.png" alt="icone Habilidades" class="icone"> Habilidades
+        <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()"><img src="icons8-html-48.png" alt="icone Habilidades" class="icone"> Habilidades
         </div>
-        <div class="navbar_itens"> <img src="icons8-usuário-48.png" alt="icone Sobre" class="icone">Sobre
+        <div class="navbar_itens" onclick="IrSobre()"> <img src="icons8-usuário-48.png" alt="icone Sobre" class="icone">Sobre
         </div>
-        <div class="navbar_itens"><img src="icons8-casa-48.png" alt="icone Home" class="icone"> Home
+        <div class="navbar_itens" onclick="IrHome()"><img src="icons8-casa-48.png" alt="icone Home" class="icone"> Home
         </div>
         <input type="checkbox" id="modo_escuro">
         <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> Portugues
@@ -52,6 +54,50 @@
             <div class="container_grupo">
                 <div class="card">Projetos Reais</div>
                 <div class="num">+5</div>
+            </div>
+        </div>
+    </div>
+    <div id="sessao2">
+        <p id="Sob_mim">Sobre mim:</p>
+        <div id="container_Sobmim">
+            <div id="foto_circulo"></div>
+            <div id="texto_sm">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis iste deleniti deserunt, perferendis dolore, fuga quod iure, harum quo aspernatur ab! Velit nostrum nihil asperiores excepturi deserunt vero sint commodi. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ratione voluptate maxime eaque beatae perferendis, magnam consectetur assumenda veritatis cumque quisquam dolorum omnis eius tenetur vel quibusdam ducimus dolores nisi quos. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad amet asperiores, officia iusto minima quasi pariatur incidunt aspernatur reiciendis eos sed dolore vero aliquid, totam, explicabo labore? Alias, minus quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda officiis, id voluptatem dolore temporibus accusamus exercitationem culpa recusandae velit deleniti sapiente sint vero adipisci itaque, minima, aliquid quibusdam nesciunt obcaecati!</p>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam quaerat nobis est adipisci, consectetur ratione accusamus corporis quo! Modi animi rerum quod facilis architecto officia voluptatem illo eum ut perferendis.</p>
+            </div>
+        </div>
+    </div>
+    <div id="sessao3">
+        <div id="text_Hab">
+            <p>Habilidades</p>
+        </div>
+        <div id="card_hab">
+            <div id="canjunto_cards_hab">
+                <div id="descricao_cima">
+                    <div class="descricao_hab">HTML</div>
+                    <div class="descricao_hab">CSS</div>
+                    <div class="descricao_hab" id="Desc_JS">Java Script</div>
+                    <div class="descricao_hab">Java</div>
+                </div>
+                <div id="cards_cima">
+                    <div class="cards_habs"></div>
+                    <div class="cards_habs"></div>
+                    <div class="cards_habs"></div>
+                    <div class="cards_habs"></div>
+                </div>
+                <div id="descricao_baixo">
+                    <div class="descricao_hab">Python</div>
+                    <div class="descricao_hab">Git</div>
+                    <div class="descricao_hab">GitHub</div>
+                    <div class="descricao_hab">Figma</div>
+                </div>
+                <div id="cards_baixo">
+                    <div class="cards_habs"></div>
+                    <div class="cards_habs"></div>
+                    <div class="cards_habs"></div>
+                    <div class="cards_habs"></div>
+                </div>
+                
             </div>
         </div>
     </div>
