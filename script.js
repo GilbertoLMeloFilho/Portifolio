@@ -34,7 +34,7 @@ function IrSobre(){
 }
 function IrHabilidades(){
     scrollTo({
-        top: 1800,
+        top: 100,
         left: 0,
         behavior: "smooth"
     })

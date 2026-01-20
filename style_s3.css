@@ -52,7 +52,9 @@
     border-radius: 7px;
     background-color: #313492;
     box-shadow: 0px 5px 5px black;
-    
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 #descricao_cima{
     display: flex;
@@ -77,6 +79,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    z-index: 5;
 }
 #Desc_JS{
     width: 129px;
@@ -84,6 +87,22 @@
     margin-right: 76px;
 
 }
+.cards_habs > img{
+    height: 100px;
+    width: 100px;
+}
+#Figma-logo{
+    height: 100px;
+    width: 66.6px;
+}
+#css-logo{
+    height: 100px;
+    width: 70.8px;
+}
+#java-logo{
+    height: 100px;
+    width: 54.6px;
+}
 .cards_habs:hover{
-    box-shadow: 0px 0px 0px 20px #313492;
+    transform: scale(1.2);
 }
