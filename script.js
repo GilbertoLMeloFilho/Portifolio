@@ -34,19 +34,85 @@ function IrSobre(){
 }
 function IrHabilidades(){
     scrollTo({
-        top: 100,
+        top: 1700,
         left: 0,
         behavior: "smooth"
     })
 }
-// 1. Selecione o elemento
-const elemento = document.querySelector('#container_Sobmim');
+function IrProjetos(){
+    scrollTo({
+        top: 2600,
+        left: 0,
+        behavior: "smooth"
+    })
+}
 
-// 2. Obtenha as informações de posição
-const retangulo = elemento.getBoundingClientRect();
+const track = document.getElementById('carrossel');
+const cards = document.querySelectorAll('.card_proj');
+const container = document.getElementById('projetos');
 
-// 3. Resultado
-console.log('Distância do topo (Y):', retangulo.top);
-console.log('Distância da esquerda (X):', retangulo.left);
-console.log('Largura:', retangulo.width);
-console.log('Altura:', retangulo.height);
+let currentIndex = 3;
+
+const gap = 46;
+const cardWidth = 362;
+
+function getOffset(index) {
+    return (
+        index * (cardWidth + gap ) + 1000 -
+        (container.offsetWidth / 2 - cardWidth / 2)
+    );
+}
+
+function updateCarousel(animate = true) {
+    track.style.transition = animate
+        ? 'transform 0.5s ease-in-out'
+        : 'none';
+
+    const offset = getOffset(currentIndex);
+    track.style.transform = `translateX(-${offset}px)`;
+
+    cards.forEach((card, i) => {
+        card.classList.toggle('active', i === currentIndex);
+    });
+}
+
+function moveNext() {
+    if (currentIndex === cards.length - 1) {
+        // vai instantâneo pro primeiro
+        currentIndex = 0;
+        updateCarousel(false);
+
+        // força repaint
+        track.offsetHeight;
+
+        updateCarousel(true);
+    } else {
+        currentIndex++;
+        updateCarousel();
+    }
+}
+
+function movePrev() {
+    if (currentIndex === 0) {
+        currentIndex = cards.length - 1;
+        updateCarousel(false);
+        track.offsetHeight;
+        updateCarousel(true);
+    } else {
+        currentIndex--;
+        updateCarousel();
+    }
+}
+
+// autoplay
+let autoPlay = setInterval(moveNext, 3000);
+
+container.addEventListener('mouseenter', () => {
+    clearInterval(autoPlay);
+});
+
+container.addEventListener('mouseleave', () => {
+    autoPlay = setInterval(moveNext, 3000);
+});
+
+updateCarousel(false);

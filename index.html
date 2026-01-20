@@ -16,7 +16,7 @@
     <div id="navbar">
         <div id="navbar_contato" class="navbar_itens"> <img src="icons8-telefone-48.png" alt="icone telefone" class="icone">Contato
         </div>
-        <div class="navbar_itens"><img src="icons8-teste-passado-48.png" alt="icone Projetos" class="icone"> Projetos
+        <div class="navbar_itens" onclick="IrProjetos()"><img src="icons8-teste-passado-48.png" alt="icone Projetos" class="icone"> Projetos
         </div>
         <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()"><img src="icons8-html-48.png" alt="icone Habilidades" class="icone"> Habilidades
         </div>
@@ -105,27 +105,19 @@
     <div id="sessao4">
         <div id="text_projetos">Projetos</div>
         <div id="projetos">
-            <div id="carrossel">
-                <div class="card_proj"></div>
-                <div class="card_proj"></div>
-                <div id="card_proj1" class="card_proj"></div>
-                <div id="card_proj2" class="card_proj"></div>
-                <div id="card_proj3" class="card_proj"></div>
-                <div id="card_proj4" class="card_proj"></div>
-                <div id="card_proj5" class="card_proj"></div>
-                <div id="card_proj6" class="card_proj"></div>
-                <div id="card_proj7" class="card_proj"></div>
-                <div class="card_proj"></div>
-                <div class="card_proj"></div>
+            <div class="carrossel-track" id="carrossel">
+                <div class="canto"></div>
+                <div class="card_proj" id="c1">1</div>
+                <div class="card_proj" id="c2">2</div>
+                <div class="card_proj" id="c3">3</div>
+                <div class="card_proj" id="c4">4</div>
+                <div class="card_proj" id="c5">5</div>
+                <div class="card_proj" id="c6">6</div>
+                <div class="canto"></div>
             </div>
-            <div id="slider_nav">
-                <a href="#card_proj1"></a>
-                <a href="#card_proj2"></a>
-                <a href="#card_proj3"></a>
-                <a href="#card_proj4"></a>
-                <a href="#card_proj5"></a>
-                <a href="#card_proj6"></a>
-                <a href="#card_proj7"></a>
+            <div class="nav-buttons">
+                <button onclick="movePrev()"><img src="icons8-avançar-48.png" alt="avancar" id="voltar"></button>
+                <button onclick="moveNext()"><img src="icons8-avançar-48.png" alt="avancar" ></button>
             </div>
         </div>
     </div>
