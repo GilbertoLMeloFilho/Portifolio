@@ -11,10 +11,11 @@
     <link rel="stylesheet" href="style_s2.css">
     <link rel="stylesheet" href="style_s3.css">
     <link rel="stylesheet" href="style_s4.css">
+    <link rel="stylesheet" href="style_s5.css">
 </head>
 <body>
     <div id="navbar">
-        <div id="navbar_contato" class="navbar_itens"> <img src="icons8-telefone-48.png" alt="icone telefone" class="icone">Contato
+        <div id="navbar_contato" class="navbar_itens" onclick="IrContato()"> <img src="icons8-telefone-48.png" alt="icone telefone" class="icone">Contato
         </div>
         <div class="navbar_itens" onclick="IrProjetos()"><img src="icons8-teste-passado-48.png" alt="icone Projetos" class="icone"> Projetos
         </div>
@@ -41,8 +42,8 @@
                 <div class="linha item-pequeno"></div>
                 <p id="t2" class="item-pequeno">Developer Full-Stack</p>
                 <div id="botoes">
-                    <div class="item-pequeno botao"><a href="https://github.com/GilbertoLMeloFilho">GitHub</a></div>
-                    <div class="item-pequeno botao"><a href="https://www.instagram.com/gilzinmf/">Instagram</a></div>
+                    <a href="https://github.com/GilbertoLMeloFilho"><div class="item-pequeno botao" id="botao_github">GitHub</div></a>
+                    <a href="https://www.instagram.com/gilzinmf/"><div class="item-pequeno botao">Instagram</div></a>
                 </div>
             </div>
             <div id="foto"></div>
@@ -120,6 +121,32 @@
                 <button onclick="moveNext()"><img src="icons8-avançar-48.png" alt="avancar" ></button>
             </div>
         </div>
+    </div>
+    <div id="sessao5">
+        <div id="text_contato"><p>Contato</p></div>
+        <div id="cards_contato">
+            <div id="mensagem">
+                <p>E-mail</p>
+                <form action="">
+                    <input type="text" id="nome_cont" class="inpu_msg" placeholder="Nome:">
+                    <input type="text" id="email_cont" class="inpu_msg" placeholder="E-mail:">
+                    <textarea id="assunto_cont" class="inpu_msg" placeholder="Assunto:"></textarea>
+                    <input type="submit" id="enviar_cont" class="sub_msg" placeholder="Enviar" wrap="hard">
+                </form>
+            </div>
+            <div id="redes_sociais">
+                <a href="https://github.com/GilbertoLMeloFilho"><div class="card_redeS x1"><img src="github_logo.png" alt="Github" class="imgs_RedeS">GilbertoLMeloFilho</div></a>
+                <a href="https://instagram.com/gilzinmf"><div class="card_redeS x1"><img src="Instagram_icon_completo.png" alt="Instagram" class="imgs_RedeS">@gilzinmf</div></a>
+                <div class="card_redeS x1"><img src="Gmail_icon.png" alt="Gmail" id="gmailLogo"> gilbertolumelofilho@gmail.com</div>
+            </div>
+        </div>
+        <footer id="rodape">
+            <p>2026 © Gilberto L. Melo Filho</p>
+            <div id="logos">
+                <a href="https://instagram.com/gilzinmf"><img src="instagram_logo_vazada.png" alt="instagram" id="img_footer_insta"></a>
+                <a href="https://github.com/GilbertoLMeloFilho"><img src="github_logo.png" alt="GitHub" class="img_footer"></a>
+            </div>
+        </footer>
     </div>
     <script src="script.js"></script>
 </body>

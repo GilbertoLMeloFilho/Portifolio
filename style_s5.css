@@ -1,0 +1,152 @@
+.oxanium-<uniquifier> {
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.chivo-mono-<uniquifier> {
+  font-family: "Chivo Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+:root{
+    --primeira: #00023D
+    --segunda: #313492
+    --terceira: #9A9DE7
+    --quarta: #fff
+}
+#sessao5{
+    background-color: var(--primeira);
+    height: 80vh;
+    padding: 0px 0px 48px 0px;
+    color: var(--quarta);
+}
+#text_contato{
+    display: flex;
+    justify-content: center;
+    font-size: 64px;
+    font-weight: bold;
+}
+#text_contato > p{
+    margin-top: 0px;
+    margin-bottom: 27px;
+}
+#cards_contato{
+    height: 550px;
+    display: flex;
+    justify-content: space-around;
+}
+#mensagem{
+    height: 550px;
+    width: min-content;
+    border-radius: 7px;
+    background-color: var(--segunda);
+    padding: 0px 17px 22px 17px;
+}
+#redes_sociais{
+    height: 572px;
+    width: min-content;
+    border-radius: 7px;
+    background-color: var(--segunda);
+    display: flexbox;
+    align-items: center;
+}
+.card_redeS{
+    width: 490px;
+    height: 100px;
+    border-radius: 7px;
+    background-color: var(--terceira);
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    margin-left: 28.5px;
+    margin-right: 28.5px;
+}
+.inpu_msg{
+    height: 66px;
+    width: 505px;
+    border: 2px solid var(--quarta);
+    border-radius: 7px;
+    margin-bottom: 17px;
+    background-color: transparent;
+    font-size: 24px;
+    overflow-wrap: break-word; /* Quebra palavras longas */
+}
+.inpu_msg:placeholder-shown{
+    font-size: 24px;
+}
+.sub_msg{
+    height: 66px;
+    width: 100%;
+    border: 2px solid var(--quarta);
+    border-radius: 7px;
+    margin-bottom: 17px;
+    background-color: transparent;
+}
+#assunto_cont{
+    height: 214px;
+    width: 100%;      /* A altura que você solicitou */
+    padding: 10px;      /* Espaço interno para o texto não colar na borda */
+    resize: vertical;   /* Permite ao usuário ajustar a altura se desejar */
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho total */
+}
+#mensagem > p{
+    font-size: 40px;
+    margin-top: 14px;
+    margin-bottom: 14px;
+    display: flex;
+    justify-content: center;
+}
+#enviar_cont{
+    background-color: var(--terceira);
+    font-size: 24px;
+    color: var(--segunda);
+    border: 0px;
+}
+#enviar_cont:hover{
+    transform: scale(1.025);
+}
+.x1{
+    margin-top: 68px;
+}
+.imgs_RedeS{
+    height: 80px;
+    width: 80px;
+    margin-right: 17px;
+    margin-left: 17px;
+}
+#gmailLogo{
+    height: 60px;
+    width: 80px;
+    margin-right: 17px;
+    margin-left: 17px;
+}
+#rodape{
+    height: 70px;
+    background-color: var(--segunda);
+    margin-top: 123px;
+    padding-left: 64px;
+    padding-right: 64px;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.img_footer{
+    height: 33.75px;
+    width: 33.75px;
+}
+#logos{
+    margin-top: 14.375px;
+}
+#img_footer_insta{
+    height: 33.75px;
+    width: 45px;
+}
+a:visited{
+    color: var(--quarta);
+}
+a{
+    color: var(--quarta);
+}

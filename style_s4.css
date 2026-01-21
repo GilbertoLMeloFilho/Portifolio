@@ -10,11 +10,17 @@
   font-weight: <weight>;
   font-style: normal;
 }
+:root{
+    --primeira: #00023D
+    --segunda: #313492
+    --terceira: #9A9DE7
+    --quarta: #fff
+}
 #sessao4{
-    background-color: #00023D;
+    background-color: var(--primeira);
     height: 80vh;
     padding: 0px 0px 48px 0px;
-    color: white;
+    color: var(--quarta);
 }
 #text_projetos{
     font-size: 64px;
@@ -22,6 +28,7 @@
     align-items: center;
     justify-content: center;
     margin-bottom: 56px;
+    font-weight: bold;
 }
 #projetos {
     background-color: transparent;
@@ -43,7 +50,7 @@
     width: 362px;
     height: 457px;
     border-radius: 7px;
-    color: white;
+    color: var(--quarta);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -70,7 +77,8 @@ button {
     height: 100px;
     width: 100px;
     border: none;
-    padding: 20px;
+    padding: 0px;
+    margin: 0px;
     cursor: pointer;
     background-color: transparent;
 }

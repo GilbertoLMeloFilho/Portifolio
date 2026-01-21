@@ -10,16 +10,23 @@
   font-weight: <weight>;
   font-style: normal;
 }
+:root{
+    --primeira: #00023D
+    --segunda: #313492
+    --terceira: #9A9DE7
+    --quarta: #fff
+}
 #sessao2{
-    background-color: #00023D;
+    background-color: var(--primeira);
     height: 80vh;
     padding: 48px;
     padding-bottom: 0px;
-    color: white;
+    color: var(--quarta);
 }
 #Sob_mim{
     font-size: 64px;
     margin-top: 0px;
+    font-weight: bold;
 }
 #container_Sobmim{
     display: flex;

@@ -1,3 +1,25 @@
+
+window.onload = function(){
+    const botao = document.getElementById("modo_escuro")
+    botao = false
+    console.log("tudo certo")
+}
+const Dark_color = ['#00023D', '#313492', '#9A9DE7', '#fff']
+const white_color = ['#e3fdff', '#9dc3c9', '#80719c', '#000']
+document.getElementById("modo_escuro").addEventListener('click', function(){
+    if(this.checked){
+        document.body.style.setProperty('--primeira', white_color[0])
+        document.body.style.setProperty('--segunda', white_color[1])
+        document.body.style.setProperty('--terceira', white_color[2])
+        document.body.style.setProperty('--quarta', white_color[3])
+    }
+    else{
+        document.body.style.setProperty('--primeira', Dark_color[0])
+        document.body.style.setProperty('--segunda', Dark_color[1])
+        document.body.style.setProperty('--terceira', Dark_color[2])
+        document.body.style.setProperty('--quarta', Dark_color[3])
+    }
+})
 function escolher_lingua(){
     document.getElementById("lingua").style.display = "grid"
     document.getElementById("navbar_lingua").style.display = "none"
@@ -41,7 +63,14 @@ function IrHabilidades(){
 }
 function IrProjetos(){
     scrollTo({
-        top: 2600,
+        top: 2500,
+        left: 0,
+        behavior: "smooth"
+    })
+}
+function IrContato(){
+    scrollTo({
+        top: 4000,
         left: 0,
         behavior: "smooth"
     })

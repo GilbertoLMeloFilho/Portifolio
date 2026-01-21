@@ -10,6 +10,12 @@
   font-weight: <weight>;
   font-style: normal;
 }
+:root{
+    --primeira: #00023D
+    --segunda: #313492
+    --terceira: #9A9DE7
+    --quarta: #fff
+}
 body{
     margin: 0;
     font-family: "Oxanium", sans-serif;
@@ -26,9 +32,9 @@ body{
     position: fixed;
     top: 0px;
     left: 0px;
-    background-color: #313492;
+    background-color: var(--segunda);
     z-index: 100;
-    color: white;
+    color: var(--quarta);
 }
 .icone{
     height: 20px;
@@ -39,11 +45,11 @@ body{
 #navbar_contato{
     margin-right: 96px;
     float: right;
-    background-color: hsla(0, 0%, 100%, 0);
+    background-color: transparent;
     border-radius: 7px;
     height: 34px;
     width: 93px;
-    border: 2px solid white;
+    border: 2px solid var(--quarta);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -51,11 +57,11 @@ body{
 .navbar_itens{
     margin-right: 17px;
     float: right;
-    background-color: hsla(0, 0%, 100%, 0);
+    background-color: transparent;
     border-radius: 7px;
     height: 34px;
     width: 93px;
-    border: 2px solid white;
+    border: 2px solid var(--quarta);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -64,11 +70,11 @@ body{
 #navbar_habilidades{
     margin-right: 17px;
     float: right;
-    background-color: hsla(0, 0%, 100%, 0);
+    background-color: transparent;
     border-radius: 7px;
     height: 34px;
     width: 121px;
-    border: 2px solid white;
+    border: 2px solid var(--quarta);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -81,12 +87,12 @@ body{
     align-items: center;
 }
 #lingua{
-    background-color: #313492;
+    background-color: var(--segunda);
     height: 100px;
     width: 94px;
     margin-left: 94px;
     border-radius: 7px;
-    border: 2px solid white;
+    border: 2px solid var(--quarta);
     position: absolute;
     display: grid;
     justify-content: center;
@@ -108,7 +114,7 @@ body{
     appearance: none;
     -webkit-appearance: none;
     border-radius: 47px;
-    background-color: #9A9DE7;
+    background-color: var(--terceira);
     transition: all 0.3s ease;
 }
 #modo_escuro::before{
@@ -137,10 +143,10 @@ body{
 
 }
 #sessao1 {
-    background-color: #00023D;
+    background-color: var(--primeira);
     height: 90vh;
     padding: 48px;
-    color: white;
+    color: var(--quarta);
 }
 #apresentação{
     display: flex;
@@ -160,10 +166,13 @@ body{
     flex: 1 1 100%;
     margin: 10px 0;
     white-space: nowrap;
+    color: var(--terceira);
+    font-weight: bold;
     }
 .item-pequeno {
     flex: 0 1 auto;
     margin: 0;
+    width: 220px;
     }
 
 .linha {
@@ -171,7 +180,7 @@ body{
     margin-right: 30px;
     height: 3px;
     width: 210px;
-    background-color: #9A9DE7;
+    background-color: var(--terceira);
     }
 #l1{
     width: 375px;
@@ -182,7 +191,7 @@ body{
 }
 #t2 {
     font-size: 40px;
-    border-right: 4px solid #9A9DE7;
+    border-right: 4px solid var(--terceira);
     width: 17ch;
     white-space: nowrap;
     animation: pisca 0.4s infinite,
@@ -190,7 +199,7 @@ body{
     overflow: hidden;
 }
 .botao{
-    background-color: #313492;
+    background-color: var(--segunda);
     font-size: 24px;
     padding-left: 51px;
     padding-right: 51px;
@@ -199,11 +208,18 @@ body{
     border-radius: 7px;
     margin-top: 58px;
     margin-left: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 #botoes{
     display: flex;
-    margin-left: auto;
-    margin-right: 5px;
+    justify-content: space-between;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+#botao_github{
+    margin-left: 0px;
 }
 #foto{
     width: 526px;
@@ -234,6 +250,7 @@ body{
     align-items: center;
     justify-content: center;
     font-size: 96px;
+    font-weight: bolder;
 
 }
 .container_grupo{
@@ -242,7 +259,7 @@ body{
 .card{
     width: 316px;
     height: 80px;
-    background-color: #313492;
+    background-color: var(--segunda);
     border-radius: 7px;
     font-size: 24px;
     display: flex;
