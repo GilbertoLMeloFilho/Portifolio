@@ -32,17 +32,48 @@
     margin: 61px;
 }
 #card_hab{
-    box-shadow: inset 0px 0px 20px 6px var(--quarta);
     height: 548px;
     display: flex;
     justify-content: center;
     align-items: center;
+    position: relative;
+    background-color: transparent;
+    overflow: hidden; /* Esconde a sobra do gradiente que gira */
+}
+
+/* O rastro de luz */
+#card_hab::before {
+  content: '';
+  position: absolute;
+  width: 150%; /* Maior que a div para cobrir os cantos ao girar */
+  height: 70%;
+  /* O gradiente cria a ponta de luz e o rastro transparente */
+  background: conic-gradient(transparent 60%, #00d2ff, #3a7bd5);
+  animation: rodar 5s linear infinite;
+}
+
+/* A máscara interna para criar o efeito de "linha" */
+#card_hab::after {
+  content: '';
+  position: absolute;
+  inset: 4px; /* Espessura da borda (distância do gradiente) */
+  background: var(--primeira); /* Mesma cor do fundo do card */
+  border-radius: 8px;
+}
+@keyframes rodar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
 #canjunto_cards_hab{
     height: 450px;
     width: 1100px;
     background-color: transparent;
-    position: relative;
+    position: absolute;
+    z-index: 20;
 }
 #cards_cima{
     display: flex;
