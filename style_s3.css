@@ -32,7 +32,7 @@
     margin: 61px;
 }
 #card_hab{
-    background-color: var(--terceira);
+    box-shadow: inset 0px 0px 20px 6px var(--quarta);
     height: 548px;
     display: flex;
     justify-content: center;
@@ -112,4 +112,5 @@
 }
 .cards_habs:hover{
     transform: scale(1.2);
+    box-shadow: 0px 0px 100px var(--terceira)
 }

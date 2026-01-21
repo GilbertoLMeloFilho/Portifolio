@@ -35,21 +35,28 @@ body{
     background-color: var(--segunda);
     z-index: 100;
     color: var(--quarta);
+    opacity: 0.95;
+    border-bottom: 2px solid var(--quarta);
 }
-.icone{
-    height: 20px;
-    padding-bottom: 5px;
-    justify-content: center;
-    align-items: center;
+.navbar_itens::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--quarta);
+    transition: width 0.3s ease;
+}
+.navbar_itens:hover::after {
+    width: 100%;
 }
 #navbar_contato{
     margin-right: 96px;
     float: right;
     background-color: transparent;
-    border-radius: 7px;
     height: 34px;
     width: 93px;
-    border: 2px solid var(--quarta);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -58,26 +65,27 @@ body{
     margin-right: 17px;
     float: right;
     background-color: transparent;
-    border-radius: 7px;
     height: 34px;
     width: 93px;
-    border: 2px solid var(--quarta);
     display: flex;
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    position: relative;
+    padding-bottom: 4px;
 }
 #navbar_habilidades{
     margin-right: 17px;
     float: right;
     background-color: transparent;
-    border-radius: 7px;
     height: 34px;
     width: 121px;
-    border: 2px solid var(--quarta);
     display: flex;
     justify-content: center;
     align-items: center;
+}
+.navbar_itens:hover{
+    border-bottom: 2px solid var(--quarta);
 }
 #navbar_lingua{
     float: left;
