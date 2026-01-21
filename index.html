@@ -102,16 +102,88 @@
         <div id="projetos">
             <div class="carrossel-track" id="carrossel">
                 <div class="canto"></div>
-                <div class="card_proj" id="c1">1</div>
-                <div class="card_proj" id="c2">2</div>
-                <div class="card_proj" id="c3">3</div>
-                <div class="card_proj" id="c4">4</div>
-                <div class="card_proj" id="c5">5</div>
-                <div class="card_proj" id="c6">6</div>
+                <div class="card_proj">
+                    <div class="img_card"></div>
+                    <div class="text_card">Projeto A</div>
+                    <div class="sobre_card_total">
+                        <div class="sobre_card">Sobre</div>
+                        <div class="Assese_card">Acesse</div>
+                    </div>
+                    <div class="ling_sobre">
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                    </div>
+                </div>
+                <div class="card_proj">
+                    <div class="img_card"></div>
+                    <div class="text_card">Projeto B</div>
+                    <div class="sobre_card_total">
+                        <div class="sobre_card">Sobre</div>
+                        <div class="Assese_card">Acesse</div>
+                    </div>
+                    <div class="ling_sobre">
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                    </div>
+                </div>
+                <div class="card_proj">
+                    <div class="img_card"></div>
+                    <div class="text_card">Projeto C</div>
+                    <div class="sobre_card_total">
+                        <div class="sobre_card">Sobre</div>
+                        <div class="Assese_card">Acesse</div>
+                    </div>
+                    <div class="ling_sobre">
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                    </div>
+                </div>
+                <div class="card_proj">
+                    <div class="img_card"></div>
+                    <div class="text_card">Projeto D</div>
+                    <div class="sobre_card_total">
+                        <div class="sobre_card">Sobre</div>
+                        <div class="Assese_card">Acesse</div>
+                    </div>
+                    <div class="ling_sobre">
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                    </div>
+                </div>
+                <div class="card_proj">
+                    <div class="img_card"></div>
+                    <div class="text_card">Projeto E</div>
+                    <div class="sobre_card_total">
+                        <div class="sobre_card">Sobre</div>
+                        <div class="Assese_card">Acesse</div>
+                    </div>
+                    <div class="ling_sobre">
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                    </div>
+                </div>
+                <div class="card_proj">
+                    <div class="img_card"></div>
+                    <div class="text_card">Projeto J</div>
+                    <div class="sobre_card_total">
+                        <div class="sobre_card">Sobre</div>
+                        <div class="Assese_card">Acesse</div>
+                    </div>
+                    <div class="ling_sobre">
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                        <div class="ling_proj"></div>
+                    </div>
+                </div>
                 <div class="canto"></div>
             </div>
             <div class="nav-buttons">
-                <button onclick="movePrev()"><img src="icons8-avançar-48.png" alt="avancar" id="voltar"></button>
+                <button onclick="movePrev()" id="voltar_button"><img src="icons8-avançar-48.png" alt="avancar" id="voltar"></button>
                 <button onclick="moveNext()"><img src="icons8-avançar-48.png" alt="avancar" ></button>
             </div>
         </div>
@@ -119,8 +191,17 @@
     <div id="sessao5">
         <div id="text_contato"><p>Contato</p></div>
         <div id="cards_contato">
+            <div id="redes_sociais">
+                <a href="https://github.com/GilbertoLMeloFilho"><div class="card_redeS x1"><img src="github_logo.png" alt="Github" class="imgs_RedeS">GilbertoLMeloFilho</div></a>
+                <a href="https://instagram.com/gilzinmf"><div class="card_redeS x1"><img src="Instagram_icon_completo.png" alt="Instagram" class="imgs_RedeS">@gilzinmf</div></a>
+                <div class="card_redeS x1"><img src="Gmail_icon.png" alt="Gmail" id="gmailLogo"> gilbertolumelofilho@gmail.com</div>
+                <div class="card_redeS x1" id="card_mensagem" onclick="mostarcontato()"> Mensagem</div>
+            </div>
             <div id="mensagem">
-                <p>E-mail</p>
+                <div id="imgMaisTexto">
+                    <img src="icons8-avançar-48.png" alt="voltar" onclick="voltarcontato()">
+                    <p>E-mail</p>
+                </div>
                 <form action="">
                     <input type="text" id="nome_cont" class="inpu_msg" placeholder="Nome:">
                     <input type="text" id="email_cont" class="inpu_msg" placeholder="E-mail:">
@@ -128,19 +209,16 @@
                     <input type="submit" id="enviar_cont" class="sub_msg" placeholder="Enviar" wrap="hard">
                 </form>
             </div>
-            <div id="redes_sociais">
-                <a href="https://github.com/GilbertoLMeloFilho"><div class="card_redeS x1"><img src="github_logo.png" alt="Github" class="imgs_RedeS">GilbertoLMeloFilho</div></a>
-                <a href="https://instagram.com/gilzinmf"><div class="card_redeS x1"><img src="Instagram_icon_completo.png" alt="Instagram" class="imgs_RedeS">@gilzinmf</div></a>
-                <div class="card_redeS x1"><img src="Gmail_icon.png" alt="Gmail" id="gmailLogo"> gilbertolumelofilho@gmail.com</div>
-            </div>
         </div>
-        <footer id="rodape">
-            <p>2026 © Gilberto L. Melo Filho</p>
-            <div id="logos">
-                <a href="https://instagram.com/gilzinmf"><img src="instagram_logo_vazada.png" alt="instagram" id="img_footer_insta"></a>
-                <a href="https://github.com/GilbertoLMeloFilho"><img src="github_logo.png" alt="GitHub" class="img_footer"></a>
-            </div>
-        </footer>
+        <div id="pre_rodape">
+            <footer id="rodape">
+                <p>2026 © Gilberto L. Melo Filho</p>
+                <div id="logos">
+                    <a href="https://instagram.com/gilzinmf"><img src="instagram_logo_vazada.png" alt="instagram" id="img_footer_insta"></a>
+                    <a href="https://github.com/GilbertoLMeloFilho"><img src="github_logo.png" alt="GitHub" class="img_footer"></a>
+                </div>
+            </footer>
+        </div>
     </div>
     <script src="script.js"></script>
 </body>

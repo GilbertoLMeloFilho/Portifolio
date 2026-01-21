@@ -18,9 +18,18 @@
 }
 #sessao5{
     background-color: var(--primeira);
-    height: 80vh;
-    padding: 0px 0px 48px 0px;
+    height: 100vh;
+    padding: 0px;
     color: var(--quarta);
+}
+#imgMaisTexto{
+    display: flex;
+    align-items: center;
+}
+#imgMaisTexto > img{
+    rotate: 180deg;
+    height: 50px;
+    width: 50px;
 }
 #text_contato{
     display: flex;
@@ -33,9 +42,10 @@
     margin-bottom: 27px;
 }
 #cards_contato{
-    height: 550px;
+    height: 740px;
     display: flex;
     justify-content: space-around;
+    position: relative;
 }
 #mensagem{
     height: 550px;
@@ -43,14 +53,16 @@
     border-radius: 7px;
     background-color: var(--segunda);
     padding: 0px 17px 22px 17px;
+    position: absolute;
+    display: none;
 }
 #redes_sociais{
-    height: 572px;
+    height: 740px;
     width: min-content;
     border-radius: 7px;
     background-color: var(--segunda);
-    display: flexbox;
     align-items: center;
+    position: absolute;
 }
 .card_redeS{
     width: 490px;
@@ -71,7 +83,7 @@
     margin-bottom: 17px;
     background-color: transparent;
     font-size: 24px;
-    overflow-wrap: break-word; /* Quebra palavras longas */
+    overflow-wrap: break-word;
 }
 .inpu_msg:placeholder-shown{
     font-size: 24px;
@@ -86,17 +98,19 @@
 }
 #assunto_cont{
     height: 214px;
-    width: 100%;      /* A altura que você solicitou */
-    padding: 10px;      /* Espaço interno para o texto não colar na borda */
-    resize: vertical;   /* Permite ao usuário ajustar a altura se desejar */
-    box-sizing: border-box; /* Garante que o padding não aumente o tamanho total */
+    width: 100%;
+    padding: 10px;
+    resize: vertical;
+    box-sizing: border-box;
 }
-#mensagem > p{
+#imgMaisTexto > p{
     font-size: 40px;
     margin-top: 14px;
+    margin-left: 140px;
     margin-bottom: 14px;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 #enviar_cont{
     background-color: var(--terceira);
@@ -110,6 +124,12 @@
 .x1{
     margin-top: 68px;
 }
+#card_mensagem{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
 .imgs_RedeS{
     height: 80px;
     width: 80px;
@@ -121,6 +141,9 @@
     width: 80px;
     margin-right: 17px;
     margin-left: 17px;
+}
+#pre_rodape{
+    display: block;
 }
 #rodape{
     height: 70px;

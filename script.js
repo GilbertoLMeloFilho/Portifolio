@@ -1,11 +1,10 @@
-
 window.onload = function(){
     const botao = document.getElementById("modo_escuro")
     botao = false
     console.log("tudo certo")
 }
 const Dark_color = ['#00023D', '#313492', '#9A9DE7', '#fff']
-const white_color = ['#e3fdff', '#9dc3c9', '#80719c', '#000']
+const white_color = ['#f5feff', '#9cdfe9', '#ab7eff', '#000']
 document.getElementById("modo_escuro").addEventListener('click', function(){
     if(this.checked){
         document.body.style.setProperty('--primeira', white_color[0])
@@ -70,7 +69,7 @@ function IrProjetos(){
 }
 function IrContato(){
     scrollTo({
-        top: 4000,
+        top: 3350,
         left: 0,
         behavior: "smooth"
     })
@@ -145,3 +144,12 @@ container.addEventListener('mouseleave', () => {
 });
 
 updateCarousel(false);
+
+function mostarcontato(){
+    document.getElementById("mensagem").style.display = "block"
+    document.getElementById("redes_sociais").style.display = "none"
+}
+function voltarcontato(){
+    document.getElementById("mensagem").style.display = "none"
+    document.getElementById("redes_sociais").style.display = "block"
+}
