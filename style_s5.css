@@ -30,6 +30,7 @@
     rotate: 180deg;
     height: 50px;
     width: 50px;
+    cursor: pointer;
 }
 #text_contato{
     display: flex;
@@ -55,6 +56,7 @@
     padding: 0px 17px 22px 17px;
     position: absolute;
     display: none;
+    box-shadow: 0px 0px 40px #00d2ff;
 }
 #redes_sociais{
     height: 740px;
@@ -63,6 +65,7 @@
     background-color: var(--segunda);
     align-items: center;
     position: absolute;
+    box-shadow: 0px 0px 40px #00d2ff;
 }
 .card_redeS{
     width: 490px;
@@ -88,13 +91,17 @@
 .inpu_msg:placeholder-shown{
     font-size: 24px;
 }
-.sub_msg{
+#sub_msg{
     height: 66px;
     width: 100%;
     border: 2px solid var(--quarta);
     border-radius: 7px;
     margin-bottom: 17px;
     background-color: transparent;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--terceira);
 }
 #assunto_cont{
     height: 214px;
@@ -155,6 +162,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+    box-shadow: 0px 0px 40px #00d2ff;
 }
 .img_footer{
     height: 33.75px;

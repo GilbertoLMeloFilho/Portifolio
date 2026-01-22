@@ -38,6 +38,13 @@
     height: 466px;
     width: 466px;
     border-radius: 999px;
+    box-shadow: 0px 0px 40px #00d2ff;
+    overflow: hidden;
+}
+#minha_foto{
+    height: 828.4px;
+    width: 480px;
+    margin-bottom: 100px;
 }
 #texto_sm{
     height: 338px;

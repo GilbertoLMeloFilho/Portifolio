@@ -15,48 +15,58 @@
 </head>
 <body>
     <div id="navbar">
-        <div id="navbar_contato" class="navbar_itens" onclick="IrContato()">Contato</div>
-        <div class="navbar_itens" onclick="IrProjetos()"> Projetos</div>
-        <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()">Habilidades</div>
-        <div class="navbar_itens" onclick="IrSobre()">Sobre</div>
-        <div class="navbar_itens" onclick="IrHome()">Home</div>
+        <div id="navbar_contato" class="navbar_itens" onclick="IrContato()">Contact</div>
+        <div id="n1" class="navbar_itens" onclick="IrProjetos()"> Projcts</div>
+        <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()">Skills</div>
+        <div id="n2" class="navbar_itens" onclick="IrSobre()">About</div>
+        <div id="n3" class="navbar_itens" onclick="IrHome()">Home</div>
         <input type="checkbox" id="modo_escuro">
-        <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> Portugues</div>
+        <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> English</div>
         <div id="lingua">
             <div class="tipo_lingua" onclick="lingua_port()">Portugues</div>
-            <div class="tipo_lingua" onclick="lingua_ing()">Ingles</div>
+            <div class="tipo_lingua" onclick="lingua_ing()">English</div>
         </div>
     </div>
     <div id="sessao1">
         <div id="apresentação">
             <div id="titulo">
-                <p id="t1" class="item-pequeno">Olá mundo, sou</p>
-                <div id="l1" class="linha item-pequeno"></div>
-                <p id="nome">{Gilberto L. Melo Filho}</p>
-                <div class="linha item-pequeno"></div>
-                <p id="t2" class="item-pequeno">Developer Full-Stack</p>
-                <div id="botoes">
-                    <a href="https://github.com/GilbertoLMeloFilho"><div class="item-pequeno botao" id="botao_github">GitHub</div></a>
-                    <a href="https://www.instagram.com/gilzinmf/"><div class="item-pequeno botao">Instagram</div></a>
+                <div id="caixa1">
+                    <p id="t1">Hello Word, I am</p>
+                    <div id="l1" class="linha"></div>
+                </div>
+                <div id="caixa2">
+                    <p id="nome">{Gilberto L. Melo Filho}</p>
+                </div>
+                <div id="caixa3">
+                    <div id="p1" class="linha"></div>
+                    <p id="t2">Full-Stack Developer</p>
+                </div>
+                <div id="caixa 4">
+                    <div id="botoes">
+                        <a href="https://github.com/GilbertoLMeloFilho"><div class="botao" id="botao_github">GitHub</div></a>
+                        <a href="https://www.instagram.com/gilzinmf/"><div class="botao">Instagram</div></a>
+                    </div>
                 </div>
             </div>
-            <div id="foto"></div>
+            <div id="foto"> <img src="Programing_img2.png" alt="I programing" id="img_principal"></div>
         </div>
         <div id="cards">
             <div class="container_grupo">
-                <div class="card">Linguagens Dominadas</div>
+                <div id="m1" class="card">Dominated Languages</div>
                 <div class="num">3</div>
             </div>
             <div class="container_grupo">
-                <div class="card">Projetos Reais</div>
+                <div id="m2" class="card">Real Projects</div>
                 <div class="num">+5</div>
             </div>
         </div>
     </div>
     <div id="sessao2">
-        <p id="Sob_mim">Sobre mim:</p>
+        <p id="Sob_mim">About me:</p>
         <div id="container_Sobmim">
-            <div id="foto_circulo"></div>
+            <div id="foto_circulo">
+                <img src="20250922_164522.jpg" alt="Foto_minha" id="minha_foto">
+            </div>
             <div id="texto_sm">
                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis iste deleniti deserunt, perferendis dolore, fuga quod iure, harum quo aspernatur ab! Velit nostrum nihil asperiores excepturi deserunt vero sint commodi. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ratione voluptate maxime eaque beatae perferendis, magnam consectetur assumenda veritatis cumque quisquam dolorum omnis eius tenetur vel quibusdam ducimus dolores nisi quos. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad amet asperiores, officia iusto minima quasi pariatur incidunt aspernatur reiciendis eos sed dolore vero aliquid, totam, explicabo labore? Alias, minus quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda officiis, id voluptatem dolore temporibus accusamus exercitationem culpa recusandae velit deleniti sapiente sint vero adipisci itaque, minima, aliquid quibusdam nesciunt obcaecati!</p>
                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam quaerat nobis est adipisci, consectetur ratione accusamus corporis quo! Modi animi rerum quod facilis architecto officia voluptatem illo eum ut perferendis.</p>
@@ -65,7 +75,7 @@
     </div>
     <div id="sessao3">
         <div id="text_Hab">
-            <p>Habilidades</p>
+            <p id="m3">Skils</p>
         </div>
         <div id="card_hab">
             <div id="canjunto_cards_hab">
@@ -98,7 +108,7 @@
         </div>
     </div>
     <div id="sessao4">
-        <div id="text_projetos">Projetos</div>
+        <div id="text_projetos">Projcts</div>
         <div id="projetos">
             <div class="carrossel-track" id="carrossel">
                 <div class="canto"></div>
@@ -106,8 +116,8 @@
                     <div class="img_card"></div>
                     <div class="text_card">Projeto A</div>
                     <div class="sobre_card_total">
-                        <div class="sobre_card">Sobre</div>
-                        <div class="Assese_card">Acesse</div>
+                        <div class="sobre_card">About</div>
+                        <div class="Assese_card">Access</div>
                     </div>
                     <div class="ling_sobre">
                         <div class="ling_proj"></div>
@@ -119,8 +129,8 @@
                     <div class="img_card"></div>
                     <div class="text_card">Projeto B</div>
                     <div class="sobre_card_total">
-                        <div class="sobre_card">Sobre</div>
-                        <div class="Assese_card">Acesse</div>
+                        <div class="sobre_card">About</div>
+                        <div class="Assese_card">Access</div>
                     </div>
                     <div class="ling_sobre">
                         <div class="ling_proj"></div>
@@ -132,8 +142,8 @@
                     <div class="img_card"></div>
                     <div class="text_card">Projeto C</div>
                     <div class="sobre_card_total">
-                        <div class="sobre_card">Sobre</div>
-                        <div class="Assese_card">Acesse</div>
+                        <div class="sobre_card">About</div>
+                        <div class="Assese_card">Access</div>
                     </div>
                     <div class="ling_sobre">
                         <div class="ling_proj"></div>
@@ -145,8 +155,8 @@
                     <div class="img_card"></div>
                     <div class="text_card">Projeto D</div>
                     <div class="sobre_card_total">
-                        <div class="sobre_card">Sobre</div>
-                        <div class="Assese_card">Acesse</div>
+                        <div class="sobre_card">About</div>
+                        <div class="Assese_card">Access</div>
                     </div>
                     <div class="ling_sobre">
                         <div class="ling_proj"></div>
@@ -158,8 +168,8 @@
                     <div class="img_card"></div>
                     <div class="text_card">Projeto E</div>
                     <div class="sobre_card_total">
-                        <div class="sobre_card">Sobre</div>
-                        <div class="Assese_card">Acesse</div>
+                        <div class="sobre_card">About</div>
+                        <div class="Assese_card">Access</div>
                     </div>
                     <div class="ling_sobre">
                         <div class="ling_proj"></div>
@@ -171,8 +181,8 @@
                     <div class="img_card"></div>
                     <div class="text_card">Projeto J</div>
                     <div class="sobre_card_total">
-                        <div class="sobre_card">Sobre</div>
-                        <div class="Assese_card">Acesse</div>
+                        <div class="sobre_card">About</div>
+                        <div class="Assese_card">Access</div>
                     </div>
                     <div class="ling_sobre">
                         <div class="ling_proj"></div>
@@ -184,18 +194,18 @@
             </div>
             <div class="nav-buttons">
                 <button onclick="movePrev()" id="voltar_button"><img src="icons8-avançar-48.png" alt="avancar" id="voltar"></button>
-                <button onclick="moveNext()"><img src="icons8-avançar-48.png" alt="avancar" ></button>
+                <button onclick="moveNext()" class="boton"><img src="icons8-avançar-48.png" alt="avancar" ></button>
             </div>
         </div>
     </div>
     <div id="sessao5">
-        <div id="text_contato"><p>Contato</p></div>
+        <div id="text_contato"><p id="m4">Contact</p></div>
         <div id="cards_contato">
             <div id="redes_sociais">
                 <a href="https://github.com/GilbertoLMeloFilho"><div class="card_redeS x1"><img src="github_logo.png" alt="Github" class="imgs_RedeS">GilbertoLMeloFilho</div></a>
                 <a href="https://instagram.com/gilzinmf"><div class="card_redeS x1"><img src="Instagram_icon_completo.png" alt="Instagram" class="imgs_RedeS">@gilzinmf</div></a>
                 <div class="card_redeS x1"><img src="Gmail_icon.png" alt="Gmail" id="gmailLogo"> gilbertolumelofilho@gmail.com</div>
-                <div class="card_redeS x1" id="card_mensagem" onclick="mostarcontato()"> Mensagem</div>
+                <div class="card_redeS x1" id="card_mensagem" onclick="mostarcontato()"> Message</div>
             </div>
             <div id="mensagem">
                 <div id="imgMaisTexto">
@@ -203,10 +213,10 @@
                     <p>E-mail</p>
                 </div>
                 <form action="">
-                    <input type="text" id="nome_cont" class="inpu_msg" placeholder="Nome:">
+                    <input type="text" id="nome_cont" class="inpu_msg" placeholder="Name:">
                     <input type="text" id="email_cont" class="inpu_msg" placeholder="E-mail:">
-                    <textarea id="assunto_cont" class="inpu_msg" placeholder="Assunto:"></textarea>
-                    <input type="submit" id="enviar_cont" class="sub_msg" placeholder="Enviar" wrap="hard">
+                    <textarea id="assunto_cont" class="inpu_msg" placeholder="Topic:"></textarea>
+                    <button id="sub_msg">Submit</button>
                 </form>
             </div>
         </div>

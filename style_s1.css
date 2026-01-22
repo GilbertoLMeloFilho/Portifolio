@@ -15,6 +15,7 @@
     --segunda: #313492
     --terceira: #9A9DE7
     --quarta: #fff
+    --tamanho: 17ch
 }
 body{
     margin: 0;
@@ -161,37 +162,33 @@ body{
 }
 
 #titulo {
-    padding-top: 270px;
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    width: min-content;
-    margin-left: 100px;
+    padding-top: 100px;
     }
 
 #nome {
     font-size: 64px;
-    flex: 1 1 100%;
     margin: 10px 0;
     white-space: nowrap;
     color: var(--terceira);
     font-weight: bold;
-    }
-.item-pequeno {
-    flex: 0 1 auto;
-    margin: 0;
-    width: 220px;
-    }
-
+}
+#caixa1{
+    display: flex;
+    align-items: center;
+}
+#caixa3{
+    display: flex;
+    align-items: center;
+}
 .linha {
     margin-left: 30px;
     margin-right: 30px;
     height: 3px;
-    width: 210px;
+    width: 235px;
     background-color: var(--terceira);
-    }
+}
 #l1{
-    width: 375px;
+    width: 370px;
 }
 #t1{
     font-size: 24px;
@@ -203,7 +200,7 @@ body{
     width: 17ch;
     white-space: nowrap;
     animation: pisca 0.4s infinite,
-                digitar 5s infinite steps(18);
+                digitar 5s infinite steps(17);
     overflow: hidden;
 }
 .botao{
@@ -222,7 +219,6 @@ body{
 }
 #botoes{
     display: flex;
-    justify-content: space-between;
     margin-left: 0px;
     margin-right: 0px;
 }
@@ -237,6 +233,12 @@ body{
     margin-left: auto;
     margin-top: 100px;
     margin-right: 200px;
+    box-shadow: 0px 0px 40px #00d2ff;
+    overflow: hidden;
+}
+#img_principal{
+    width: 526px;
+    height: 481px;
 }
 #cards{
     width: 100%;
@@ -275,6 +277,7 @@ body{
     align-items: end;
     padding-bottom: 15px;
     margin-top:50px;
+    box-shadow: 0px 0px 40px #00d2ff;
     
 }
 @keyframes pisca{
@@ -287,10 +290,10 @@ body{
         width: 0;
     }
     40%{
-        width: 17ch;
+        width: var(--tamanho);
     }
     60%{
-        width: 17ch;
+        width: var(--tamanho);
     }
     100%{
         width: 0;
