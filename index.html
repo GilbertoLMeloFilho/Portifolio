@@ -15,16 +15,20 @@
 </head>
 <body>
     <div id="navbar">
-        <div id="navbar_contato" class="navbar_itens" onclick="IrContato()">Contact</div>
-        <div id="n1" class="navbar_itens" onclick="IrProjetos()"> Projcts</div>
-        <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()">Skills</div>
-        <div id="n2" class="navbar_itens" onclick="IrSobre()">About</div>
-        <div id="n3" class="navbar_itens" onclick="IrHome()">Home</div>
-        <input type="checkbox" id="modo_escuro">
-        <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> English</div>
-        <div id="lingua">
-            <div class="tipo_lingua" onclick="lingua_port()">Portugues</div>
-            <div class="tipo_lingua" onclick="lingua_ing()">English</div>
+        <div id="k1">
+            <div id="navbar_contato" class="navbar_itens" onclick="IrContato()">Contact</div>
+            <div id="n1" class="navbar_itens" onclick="IrProjetos()"> Projcts</div>
+            <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()">Skills</div>
+            <div id="n2" class="navbar_itens" onclick="IrSobre()">About</div>
+            <div id="n3" class="navbar_itens" onclick="IrHome()">Home</div>
+        </div>
+        <div id="k2">
+            <input type="checkbox" id="modo_escuro">
+            <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> English</div>
+            <div id="lingua">
+                <div class="tipo_lingua" onclick="lingua_port()">Portugues</div>
+                <div class="tipo_lingua" onclick="lingua_ing()">English</div>
+            </div>
         </div>
     </div>
     <div id="sessao1">
@@ -48,7 +52,9 @@
                     </div>
                 </div>
             </div>
-            <div id="foto"> <img src="Programing_img2.png" alt="I programing" id="img_principal"></div>
+            <div id="caixa_circulo">
+                <div id="circulo"></div>
+            </div>
         </div>
         <div id="cards">
             <div class="container_grupo">
@@ -62,12 +68,12 @@
         </div>
     </div>
     <div id="sessao2">
-        <p id="Sob_mim">About me:</p>
+        <p id="Sob_mim" class="hiddenLE">About me:</p>
         <div id="container_Sobmim">
-            <div id="foto_circulo">
+            <div id="foto_circulo" class="hidden">
                 <img src="20250922_164522.jpg" alt="Foto_minha" id="minha_foto">
             </div>
-            <div id="texto_sm">
+            <div id="texto_sm" class="hidden">
                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis iste deleniti deserunt, perferendis dolore, fuga quod iure, harum quo aspernatur ab! Velit nostrum nihil asperiores excepturi deserunt vero sint commodi. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ratione voluptate maxime eaque beatae perferendis, magnam consectetur assumenda veritatis cumque quisquam dolorum omnis eius tenetur vel quibusdam ducimus dolores nisi quos. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad amet asperiores, officia iusto minima quasi pariatur incidunt aspernatur reiciendis eos sed dolore vero aliquid, totam, explicabo labore? Alias, minus quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda officiis, id voluptatem dolore temporibus accusamus exercitationem culpa recusandae velit deleniti sapiente sint vero adipisci itaque, minima, aliquid quibusdam nesciunt obcaecati!</p>
                 <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam quaerat nobis est adipisci, consectetur ratione accusamus corporis quo! Modi animi rerum quod facilis architecto officia voluptatem illo eum ut perferendis.</p>
             </div>
@@ -75,41 +81,41 @@
     </div>
     <div id="sessao3">
         <div id="text_Hab">
-            <p id="m3">Skils</p>
+            <p id="m3" class="hidden">Skils</p>
         </div>
         <div id="card_hab">
             <div id="canjunto_cards_hab">
                 <div id="descricao_cima">
-                    <div class="descricao_hab">HTML</div>
-                    <div class="descricao_hab">CSS</div>
-                    <div class="descricao_hab" id="Desc_JS">Java Script</div>
-                    <div class="descricao_hab">Java</div>
+                    <div class="descricao_hab hiddenLE">HTML</div>
+                    <div class="descricao_hab hiddenLE">CSS</div>
+                    <div class="descricao_hab hiddenRD" id="Desc_JS">Java Script</div>
+                    <div class="descricao_hab hiddenRD">Java</div>
                 </div>
                 <div id="cards_cima">
-                    <div class="cards_habs"><img src="HTML5_logo.png" alt="Html logo"></div>
-                    <div class="cards_habs"><img src="CSS3_logo.png" alt="CSS logo" id="css-logo"></div>
-                    <div class="cards_habs"><img src="JavaScript_logo.png" alt="JavaScript logo"></div>
-                    <div class="cards_habs"><img src="Java_logo.png" alt="Java logo" id="java-logo"></div>
+                    <div class="cards_habs hiddenLE"><img src="HTML5_logo.png" alt="Html logo"></div>
+                    <div class="cards_habs hiddenLE"><img src="CSS3_logo.png" alt="CSS logo" id="css-logo"></div>
+                    <div class="cards_habs hiddenRD"><img src="JavaScript_logo.png" alt="JavaScript logo"></div>
+                    <div class="cards_habs hiddenRD"><img src="Java_logo.png" alt="Java logo" id="java-logo"></div>
                 </div>
                 <div id="descricao_baixo">
-                    <div class="descricao_hab">Python</div>
-                    <div class="descricao_hab">Git</div>
-                    <div class="descricao_hab">GitHub</div>
-                    <div class="descricao_hab">Figma</div>
+                    <div class="descricao_hab hiddenLE">Python</div>
+                    <div class="descricao_hab hiddenLE">Git</div>
+                    <div class="descricao_hab hiddenRD">GitHub</div>
+                    <div class="descricao_hab hiddenRD">Figma</div>
                 </div>
                 <div id="cards_baixo">
-                    <div class="cards_habs"><img src="Python-logo-.png" alt="Python logo"></div>
-                    <div class="cards_habs"><img src="git_logo.png" alt="git logo"></div>
-                    <div class="cards_habs"><img src="github_logo.png" alt="Github logo"></div>
-                    <div class="cards_habs"><img src="Figma-logo.png" alt="Figma logo" id="Figma-logo" ></div>
+                    <div class="cards_habs hiddenLE"><img src="Python-logo-.png" alt="Python logo"></div>
+                    <div class="cards_habs hiddenLE"><img src="git_logo.png" alt="git logo"></div>
+                    <div class="cards_habs hiddenRD"><img src="github_logo.png" alt="Github logo"></div>
+                    <div class="cards_habs hiddenRD"><img src="Figma-logo.png" alt="Figma logo" id="Figma-logo" ></div>
                 </div>
                 
             </div>
         </div>
     </div>
     <div id="sessao4">
-        <div id="text_projetos">Projcts</div>
-        <div id="projetos">
+        <div id="text_projetos" class="hidden">Projcts</div>
+        <div id="projetos" class="hidden">
             <div class="carrossel-track" id="carrossel">
                 <div class="canto"></div>
                 <div class="card_proj">
@@ -193,15 +199,15 @@
                 <div class="canto"></div>
             </div>
             <div class="nav-buttons">
-                <button onclick="movePrev()" id="voltar_button"><img src="icons8-avançar-48.png" alt="avancar" id="voltar"></button>
-                <button onclick="moveNext()" class="boton"><img src="icons8-avançar-48.png" alt="avancar" ></button>
+                <button onclick="movePrev()" id="voltar_button" class="hiddenLE"><img src="icons8-avançar-48.png" alt="avancar" id="voltar"></button>
+                <button onclick="moveNext()" class="boton hiddenRD"><img src="icons8-avançar-48.png" alt="avancar" ></button>
             </div>
         </div>
     </div>
     <div id="sessao5">
-        <div id="text_contato"><p id="m4">Contact</p></div>
+        <div id="text_contato"><p id="m4" class="hidden">Contact</p></div>
         <div id="cards_contato">
-            <div id="redes_sociais">
+            <div id="redes_sociais" class="hidden">
                 <a href="https://github.com/GilbertoLMeloFilho"><div class="card_redeS x1"><img src="github_logo.png" alt="Github" class="imgs_RedeS">GilbertoLMeloFilho</div></a>
                 <a href="https://instagram.com/gilzinmf"><div class="card_redeS x1"><img src="Instagram_icon_completo.png" alt="Instagram" class="imgs_RedeS">@gilzinmf</div></a>
                 <div class="card_redeS x1"><img src="Gmail_icon.png" alt="Gmail" id="gmailLogo"> gilbertolumelofilho@gmail.com</div>

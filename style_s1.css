@@ -159,8 +159,8 @@ body{
 }
 #apresentação{
     display: flex;
+    justify-content: space-between;
 }
-
 #titulo {
     padding-top: 100px;
     }
@@ -225,20 +225,18 @@ body{
 #botao_github{
     margin-left: 0px;
 }
-#foto{
+#circulo{
+    border-radius: 32% 68% 41% 59% / 60% 52% 48% 40%;
+    background-image: url(Programing_img2.png);
+    background-size: cover; /* Cobre toda a div, cortando se necessário */
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Não repete a imagem */
+    border: 10px solid var(--segunda);
     width: 526px;
     height: 481px;
-    border-radius: 7px;
-    background-color: green;
-    margin-left: auto;
     margin-top: 100px;
-    margin-right: 200px;
     box-shadow: 0px 0px 40px #00d2ff;
     overflow: hidden;
-}
-#img_principal{
-    width: 526px;
-    height: 481px;
 }
 #cards{
     width: 100%;
@@ -297,5 +295,90 @@ body{
     }
     100%{
         width: 0;
+    }
+}
+@media (max-width: 430px){
+    #sessao1{
+        height: 150vh;
+        padding: 24px;
+        padding-bottom: 0px;
+    }
+    #apresentação{
+        width: 100%;
+        display: block;
+    }
+    #titulo{
+        width: 100%;
+        margin-top: 20px;
+    }
+    .linha{
+        width: 30px;;
+    }
+    #l1{
+        width: 50%;
+    }
+    #nome{
+        font-size: 26px;
+    }
+    #t1{
+        font-size: 16px;
+    }
+    #t2{
+        font-size: 20px;
+    }
+    #navbar{
+        width: 100%;
+        padding: 16px;
+        position: fixed;
+    }
+    .navbar_itens{
+        margin: 0px;
+    }
+    #k1{
+        width: 100%;
+    }
+    #k2{
+        width: 10%;
+    }
+    #botoes{
+        display: flex;
+        justify-content: space-between;
+    }
+    #botoes > a{
+        width: 40%;
+        margin: 0px;
+    }
+    .botao{
+        font-size: 19px;
+    }
+    #circulo{
+        width: 80%;
+        height: 300px;
+        margin-top: 50px;
+        border: 5px solid var(--segunda);
+    }
+    #caixa_circulo{
+        display: flex;
+        justify-content: center;
+    }
+    #cards{
+        margin-top: 60px;
+        display: block;
+        height: 300px;
+    }
+    #m2{
+        margin-top: 100px;
+    }
+    .num{
+        margin-top: 0;
+    }
+    .container_grupo{
+        width: 100%;
+    }
+    #m1{
+        width: 100%;
+    }
+    #m2{
+        width: 100%;
     }
 }

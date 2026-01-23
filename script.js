@@ -8,6 +8,13 @@ window.onload = function(){
 const Dark_color = ['#00023D', '#313492', '#9A9DE7', '#fff']
 const white_color = ['#f5feff', '#9cdfe9', '#ab7eff', '#000']
 const tamanho = ['17ch', '22ch']
+
+document.body.style.setProperty('--primeira', Dark_color[0])
+document.body.style.setProperty('--segunda', Dark_color[1])
+document.body.style.setProperty('--terceira', Dark_color[2])
+document.body.style.setProperty('--quarta', Dark_color[3])
+document.body.style.setProperty('--tamanho', tamanho[0])
+
 document.getElementById("modo_escuro").addEventListener('click', function(){
     if(this.checked){
         document.body.style.setProperty('--primeira', white_color[0])
@@ -61,8 +68,6 @@ function lingua_port(){
     document.getElementById("assunto_cont").setAttribute('placeholder', "Assunto:")
     document.getElementById("enviar_cont").setAttribute('placeholder', "Enviar")
     document.body.style.setProperty('--tamanho', tamanho[1])
-    console.log(tamanho[1])
-    console.log(lingua)
 }
 function lingua_ing(){
     document.getElementById("lingua").style.display = "none"
@@ -97,9 +102,7 @@ function lingua_ing(){
     document.getElementById("nome_cont").setAttribute('placeholder', "Name:")
     document.getElementById("assunto_cont").setAttribute('placeholder', "Topic:")
     document.getElementById("card_mensagem").innerHTML = "Message"
-    console.log(lingua)
     document.body.style.setProperty('--tamanho', tamanho[0])
-    console.log(tamanho[0])
 }
 function IrHome(){
     scrollTo({
@@ -215,3 +218,18 @@ function voltarcontato(){
     document.getElementById("mensagem").style.display = "none"
     document.getElementById("redes_sociais").style.display = "block"
 }
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    } else {
+      entry.target.classList.remove('show');
+    }
+  });
+});
+
+// Observa TODOS os elementos animáveis
+document
+  .querySelectorAll('.hidden, .hiddenLE, .hiddenRD')
+  .forEach((el) => observer.observe(el));
