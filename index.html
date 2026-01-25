@@ -15,20 +15,23 @@
 </head>
 <body>
     <div id="navbar">
-        <div id="k1">
-            <div id="navbar_contato" class="navbar_itens" onclick="IrContato()">Contact</div>
-            <div id="n1" class="navbar_itens" onclick="IrProjetos()"> Projcts</div>
-            <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()">Skills</div>
-            <div id="n2" class="navbar_itens" onclick="IrSobre()">About</div>
-            <div id="n3" class="navbar_itens" onclick="IrHome()">Home</div>
-        </div>
-        <div id="k2">
-            <input type="checkbox" id="modo_escuro">
-            <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> English</div>
-            <div id="lingua">
-                <div class="tipo_lingua" onclick="lingua_port()">Portugues</div>
-                <div class="tipo_lingua" onclick="lingua_ing()">English</div>
+        <div id="kgeral">
+             <div id="k2">
+                <input type="checkbox" id="modo_escuro">
+                <div id="navbar_lingua" class="navbar_itens" onclick="escolher_lingua()"> English</div>
+                <div id="lingua">
+                    <div class="tipo_lingua" onclick="lingua_port()">Portugues</div>
+                    <div class="tipo_lingua" onclick="lingua_ing()">English</div>
+                </div>
             </div>
+            <div id="k1">
+                <div id="navbar_contato" class="navbar_itens" onclick="IrContato()">Contact</div>
+                <div id="n1" class="navbar_itens" onclick="IrProjetos()"> Projcts</div>
+                <div id="navbar_habilidades" class="navbar_itens" onclick="IrHabilidades()">Skills</div>
+                <div id="n2" class="navbar_itens" onclick="IrSobre()">About</div>
+                <div id="n3" class="navbar_itens" onclick="IrHome()">Home</div>
+            </div>
+           
         </div>
     </div>
     <div id="sessao1">
@@ -68,10 +71,13 @@
         </div>
     </div>
     <div id="sessao2">
-        <p id="Sob_mim" class="hiddenLE">About me:</p>
+        <div class="caixa_texto">
+            <p id="Sob_mim" class="hiddenLE">About me:</p>
+        </div>
         <div id="container_Sobmim">
-            <div id="foto_circulo" class="hidden">
-                <img src="20250922_164522.jpg" alt="Foto_minha" id="minha_foto">
+            <div id="caixa_foto">
+                <div id="foto_circulo" class="hidden">
+                </div>
             </div>
             <div id="texto_sm" class="hidden">
                 <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officiis iste deleniti deserunt, perferendis dolore, fuga quod iure, harum quo aspernatur ab! Velit nostrum nihil asperiores excepturi deserunt vero sint commodi. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ratione voluptate maxime eaque beatae perferendis, magnam consectetur assumenda veritatis cumque quisquam dolorum omnis eius tenetur vel quibusdam ducimus dolores nisi quos. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad amet asperiores, officia iusto minima quasi pariatur incidunt aspernatur reiciendis eos sed dolore vero aliquid, totam, explicabo labore? Alias, minus quo. Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda officiis, id voluptatem dolore temporibus accusamus exercitationem culpa recusandae velit deleniti sapiente sint vero adipisci itaque, minima, aliquid quibusdam nesciunt obcaecati!</p>
