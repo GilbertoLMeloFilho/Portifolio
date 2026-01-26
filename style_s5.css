@@ -181,14 +181,3 @@ a:visited{
 a{
     color: var(--quarta);
 }
-@media (max-width: 430px){
-    #sessao5{
-        padding: 16px;
-    }
-    #cards_contato{
-
-    }
-    .card_redeS{
-        
-    }
-}
