@@ -235,7 +235,27 @@ const observer = new IntersectionObserver((entries) => {
   });
 });
 
-// Observa TODOS os elementos animáveis
 document
   .querySelectorAll('.hidden, .hiddenLE, .hiddenRD')
   .forEach((el) => observer.observe(el));
+
+  var about = document.querySelector('#sobre_sarau')
+
+  if (about) {
+    about.addEventListener('click', function () {
+      popup.style.display = 'flex';
+    });
+  }
+// Elementos do popup
+  var popup = document.getElementById('popup');
+  var mensagem = document.getElementById('mensagem');
+  var loading = document.getElementById('loading');
+  var fecharPopup = document.getElementById('fecharPopup');
+  const img = document.querySelector("#correto")
+
+  // Fecha o popup pelo botão X
+  if (fecharPopup) {
+    fecharPopup.addEventListener('click', function () {
+      popup.style.display = 'none';
+    });
+  }
